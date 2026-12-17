@@ -9,7 +9,7 @@ body {
 
     margin: 0 auto;
     background-color: #FFF8F5;
-   
+
 }
 
 
@@ -267,6 +267,95 @@ header {
 
 
 
+/* amader oitijjo er kaj ses and speciality er kaj suru */
+
+
+
+
+.speciality-intro {
+
+    margin-top: 110px;
+    text-align: center;
+
+}
+
+
+
+.speciality-intro p {
+
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+
+.speciality-hero {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+
+
+
+.speciality-card {
+
+    max-width: 260px;
+    padding: 28px 20px;
+    background-color: white;
+
+}
+
+
+
+.speciality-card-img {
+
+    max-width: 90%;
+   margin: 0 auto;
+
+}
+
+
+
+.speciality-card-intro {
+
+    max-width: 90%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+
+
+.speciality-card-intro-1st {
+
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+
+
+.speciality-card-intro span {
+
+    font-size: 13px;
+    color: #666666;
+    text-align: center;
+}
+
+
+
+.speciality-card-intro-price{
+
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
 
 
 
@@ -348,49 +437,61 @@ header {
 
 
 
-.amader-oitijjo-contant {
+    .amader-oitijjo-contant {
 
-    margin-top: 40px;
-    padding: 30px 20px;
-    background-color: white;
-    text-align: center;
-    box-sizing: border-box;
-}
-
-
-
-.amader-oitijjo-contant-intro, .amader-oitijjo-card-parent{
-
-    max-width: 100%;
-}
+        margin-top: 40px;
+        padding: 30px 20px;
+        background-color: white;
+        text-align: center;
+        box-sizing: border-box;
+    }
 
 
 
-.oitijjo-card-icon {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #dfc4b7;
-    font-size: 16px;
-}
+    .amader-oitijjo-contant-intro,
+    .amader-oitijjo-card-parent {
+
+        max-width: 100%;
+    }
+
+
+
+    .oitijjo-card-icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        border-radius: 50%;
+        background-color: #dfc4b7;
+        font-size: 16px;
+    }
 
 
 
 
-.oitijjo-card-intro p {
+    .oitijjo-card-intro p {
 
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 2px;
-}
+        font-size: 13px;
+        font-weight: bold;
+        margin-bottom: 2px;
+    }
 
 
-.oitijjo-card-intro span {
+    .oitijjo-card-intro span {
 
-    font-size: 11px;
-    color: #666666;
-}
+        font-size: 11px;
+        color: #666666;
+    }
+
+
+    /* amader oitijjo er kaj ses and speciality er kaj suru */
+
+
+    .speciality-hero{
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
 
 }
