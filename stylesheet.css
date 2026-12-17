@@ -66,6 +66,7 @@ header {
     list-style: none;
     color: #181818;
     font-weight: 600;
+
 }
 
 
@@ -91,7 +92,6 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
 }
 
 
@@ -153,11 +153,11 @@ header {
 
 
 .amader-oitijjo-contant-intro {
-    width: 55%;
+    max-width: 55%;
 }
 
 .amader-oitijjo-card-parent {
-    width: 35%;
+    max-width: 35%;
 }
 
 .amader-oitijjo-intro {
@@ -178,16 +178,11 @@ header {
 
 .amader-oitijjo-contant {
 
+    margin-top: 40px;
     padding: 50px 60px;
     background-color: white;
 }
 
-
-
-.amader-oitijjo-contant {
-
-    margin-top: 40px;
-}
 
 
 
@@ -222,7 +217,7 @@ header {
 
 
 
-.amader-oitijjo-card-parent{
+.amader-oitijjo-card-parent {
 
     display: flex;
     flex-direction: column;
@@ -236,7 +231,7 @@ header {
     padding: 18px 22px;
     display: flex;
     background-color: #FFE5D9;
-    gap: 20px;
+    gap: 10px;
     border-radius: 8px;
 }
 
@@ -246,7 +241,7 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    padding: 15px;
     border-radius: 50%;
     background-color: #dfc4b7;
     font-size: 20px;
@@ -255,7 +250,7 @@ header {
 
 .oitijjo-card-intro p {
 
-    font-size: 17px;
+    font-size: 15px;
     font-weight: bold;
     margin-bottom: 4px;
 }
@@ -263,7 +258,7 @@ header {
 
 .oitijjo-card-intro span {
 
-    font-size: 14px;
+    font-size: 12px;
     color: #666666;
 }
 
@@ -342,6 +337,30 @@ header {
     /* header er kaj ses and amader oitijjo er kaj suru */
 
 
+    .amader-oitijjo-contant {
 
+        flex-direction: column;
+        width: 100%;
+        gap: 30px;
+    }
+
+
+
+.amader-oitijjo-contant {
+
+    margin-top: 40px;
+    padding: 30px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+
+.amader-oitijjo-contant-intro {
+    max-width: 100%;
+}
+
+.amader-oitijjo-card-parent {
+    max-width: 100%;
+}
 
 }
