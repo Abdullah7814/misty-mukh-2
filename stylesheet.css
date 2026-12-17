@@ -354,13 +354,14 @@ header {
     padding: 30px 20px;
     background-color: white;
     text-align: center;
+    box-sizing: border-box;
 }
 
 
 
 .amader-oitijjo-contant-intro, .amader-oitijjo-card-parent{
 
-    max-width: 90%;
+    max-width: 100%;
 }
 
 
