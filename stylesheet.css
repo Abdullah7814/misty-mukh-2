@@ -161,14 +161,14 @@ header{
 
 .nav-menu{
 
-    font-size: 15px;
-    gap: 16px;
+    font-size: 14px;
+    gap: 10px;
     
 }
 
 
 
-.primary-btn{
+nav .primary-btn{
 
     display: none;
 }
@@ -178,11 +178,8 @@ header{
 
 .banner-container{
 
-    flex-direction: column;
-    margin-top: 20px;
-    background-image: url(./images/hero-platter.svg);
-    background-repeat: no-repeat;
-    background-size: 100%;
+    flex-direction: column-reverse;
+
 }
 
  .banner-content {
@@ -191,21 +188,17 @@ header{
 }
 
 
-.banner-container .banner-content{
+.banner-container .banner-content,.banner-container-img {
 
     width: 100%;
 }
 
 
-.banner-container-img{
-
-    display: none;
-}
-
 
 .banner-content-button{
 
     display: flex;
+    margin-top: 10px;
 }
 
 }
