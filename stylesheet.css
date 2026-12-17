@@ -9,6 +9,7 @@ body {
 
     margin: 0 auto;
     background-color: #FFF8F5;
+   
 }
 
 
@@ -342,6 +343,7 @@ header {
         flex-direction: column;
         width: 100%;
         gap: 30px;
+
     }
 
 
@@ -355,12 +357,39 @@ header {
 }
 
 
-.amader-oitijjo-contant-intro {
-    max-width: 100%;
+
+.amader-oitijjo-contant-intro, .amader-oitijjo-card-parent{
+
+    max-width: 90%;
 }
 
-.amader-oitijjo-card-parent {
-    max-width: 100%;
+
+
+.oitijjo-card-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border-radius: 50%;
+    background-color: #dfc4b7;
+    font-size: 16px;
+}
+
+
+
+
+.oitijjo-card-intro p {
+
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+
+.oitijjo-card-intro span {
+
+    font-size: 11px;
+    color: #666666;
 }
 
 }
